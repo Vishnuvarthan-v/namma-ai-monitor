@@ -54,7 +54,66 @@ Team Members:
 | Ezhilan A P | 7376251CS180 | Testing, integration |
 | Fathima S | 7376251EC115 | UI design, documentation |
 
-How to Run:
+---
+ Repository Structure :
 
-To be added
+```text
+namma-ai-monitor/
+├── README.md
+├── docs/
+│   └── NAMMA_PALLI_PROJECT_REPORT.pdf
+├── datasets/
+│   └── Project datasets
+├── hardware/
+│   └── Circuit diagrams and simulation files
+└── prototype final.html
+```
+
+ Hardware Implementation :
+
+The attendance management prototype uses ESP32 and RFID technology to identify students and teachers.
+
+ Hardware Components :
+- ESP32 DevKit V1
+- RFID RC522 Reader
+- RFID Cards
+- RTC Module
+- OLED Display
+- MicroSD Card Module
+- Buzzer
+- Green and Red LEDs
+
+ Attendance Workflow :
+1. Scan the RFID card.
+2. Read the unique RFID UID.
+3. Match the UID with the registered student or teacher.
+4. Retrieve date and time using the RTC module.
+5. Check for duplicate attendance.
+6. Store attendance records in the MicroSD card.
+7. Provide feedback through the buzzer and LEDs.
+
+ Simulation :
+The hardware attendance workflow was designed and tested using Wokwi Simulator.
+
+ Dataset Documentation :
+
+The `datasets/` directory contains the sample datasets used for student, teacher, management, and attendance management.
+
+ Project Documentation :
+
+The complete project report covering Phase 1 and Phase 2 is available in the `docs/` directory.
+
+ Project Status :
+ 
+**Completed Phases:**
+- Phase 1 – AI-Powered Learning and Educational Monitoring.
+- Phase 2 – RFID-Based Student and Teacher Attendance Management.
+
+---
+
+## Team EduVision
+
+**Institution:** Bannari Amman Institute of Technology
+
+**Academic Year:** 2026–2027
 
